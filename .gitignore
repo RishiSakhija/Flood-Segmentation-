@@ -1,0 +1,32 @@
+# Archive
+archive (1).zip
+
+# Root PDFs and docs (drafts/reports not for repo)
+DI05000341.pdf
+Minor Project - Google Gemini.pdf
+Minor Project Timeline.pdf
+Seminar_1_Report.pdf
+Automated_Urban_Flood_Mapping_Repo*.pdf
+
+# Root images
+841aa4a5-c33f-46ea-aa8b-ff737953aef3.png
+
+# Bulk raw images - keep only samples/ if needed
+Testing raw images/
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+
+# Python & OS junk
+__pycache__/
+.venv/
+venv/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
